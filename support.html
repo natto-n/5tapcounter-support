@@ -1,159 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>5秒タップチャレンジ - サポート</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 20px;
-            padding: 40px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-        }
-        
-        h1 {
-            color: #667eea;
-            font-size: 32px;
-            margin-bottom: 10px;
-            text-align: center;
-        }
-        
-        .subtitle {
-            text-align: center;
-            color: #666;
-            font-size: 16px;
-            margin-bottom: 40px;
-        }
-        
-        h2 {
-            color: #667eea;
-            font-size: 24px;
-            margin-top: 40px;
-            margin-bottom: 20px;
-            border-bottom: 2px solid #667eea;
-            padding-bottom: 10px;
-        }
-        
-        h3 {
-            color: #764ba2;
-            font-size: 20px;
-            margin-top: 30px;
-            margin-bottom: 15px;
-        }
-        
-        p {
-            margin-bottom: 15px;
-            color: #555;
-        }
-        
-        ul, ol {
-            margin-left: 25px;
-            margin-bottom: 20px;
-        }
-        
-        li {
-            margin-bottom: 10px;
-            color: #555;
-        }
-        
-        .feature-box {
-            background: #f8f9fa;
-            border-left: 4px solid #667eea;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 5px;
-        }
-        
-        .contact-box {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 30px;
-            border-radius: 15px;
-            text-align: center;
-            margin-top: 40px;
-        }
-        
-        .contact-box h2 {
-            color: white;
-            border: none;
-            margin-top: 0;
-        }
-        
-        .contact-box a {
-            color: white;
-            text-decoration: underline;
-        }
-        
-        .emoji {
-            font-size: 24px;
-        }
-        
-        .screenshot-placeholder {
-            background: #f0f0f0;
-            border: 2px dashed #ccc;
-            border-radius: 10px;
-            padding: 40px;
-            text-align: center;
-            color: #999;
-            margin: 20px 0;
-        }
-        
-        @media (max-width: 600px) {
-            .container {
-                padding: 20px;
-            }
-            
-            h1 {
-                font-size: 24px;
-            }
-            
-            h2 {
-                font-size: 20px;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート | 連打測定 – Natto Apps</title>
+  <link rel="canonical" href="https://natto-n.github.io/5tapcounter-support/support.html">
+  <meta name="theme-color" content="#f6f8f5">
+  <link rel="icon" href="/loft/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="/loft/dm-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/loft/site.css">
+  <link rel="stylesheet" href="/loft/docs/help.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="/loft/docs/help.js"></script>
 </head>
-<body>
-    <div class="container">
-        <h1>連打測定</h1>
-        <p class="subtitle">サポート・ヘルプページ</p>
+<body id="top" class="doc support">
+  <a href="#main" class="skip" data-ja="本文へ移動" data-en="Skip to content">本文へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="/" aria-label="Natto Apps ホーム"><img src="/loft/natto.svg" alt="" width="43" height="43">Natto Apps</a>
+      <nav aria-label="メイン" id="menu">
+        <a href="/#apps"><span data-ja="アプリ一覧" data-en="Apps">アプリ一覧</span></a>
+        <a href="/#about"><span data-ja="プロフィール" data-en="About">プロフィール</span></a>
+        <a href="/#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg><span data-ja="お問い合わせ" data-en="Contact">お問い合わせ</span></a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 14.7A9 9 0 0 1 9.3 3.4a9.1 9.1 0 1 0 11.3 11.3Z"></path></svg><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4"></path></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg class="ic ic-cross" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.2 5.2 13.6 13.6m0-13.6L5.2 18.8"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+  <div class="locale" lang="ja">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">連打測定</p>
+          <h1>サポート</h1>
+          
+          <a class="contact-button" href="#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg>お問い合わせ</a>
+        </div>
+        <img class="object" src="/loft/docs/tap.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="関連ページ"><a href="support.html" aria-current="page">サポート</a><a href="privacy.html">プライバシーポリシー</a></div>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-ja">
+      <aside class="directory-help" aria-label="このページの内容">
+        <details open>
+          <summary>このページの内容</summary>
+          <ul><li class=""><a href="#section-1">アプリについて</a></li><li class=""><a href="#section-2">使い方</a></li><li class=""><a href="#section-3">よくある質問（FAQ）</a></li><li class=""><a href="#section-4">プライバシーとセキュリティ</a></li><li class=""><a href="#section-5">不具合の報告</a></li><li class=""><a href="#section-6">機能リクエスト</a></li><li class=""><a href="#section-7">システム要件</a></li><li class=""><a href="#section-8">アップデート情報</a></li><li class=""><a href="#contact">お問い合わせ</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p class="subtitle">サポート・ヘルプページ</p>
         
-        <section>
-            <h2>📱 アプリについて</h2>
+        <section id="section-1">
+            <h2>アプリについて</h2>
             <p>「連打測定」は、5秒間・10秒間・30秒間で何回タップできるかを競うシンプルなゲームアプリです。</p>
             
             <div class="feature-box">
                 <h3>主な機能</h3>
                 <ul>
-                    <li><span class="emoji">⚡</span> シンプルな操作で誰でもすぐにプレイ可能</li>
-                    <li><span class="emoji">📊</span> リアルタイムでタップ数をカウント</li>
-                    <li><span class="emoji">🏆</span> ベストスコアを自動保存</li>
-                    <li><span class="emoji">⏱️</span> 正確なタイマー</li>
-                    <li><span class="emoji">🎯</span> 新記録達成時の表示</li>
+                    <li> シンプルな操作で誰でもすぐにプレイ可能</li>
+                    <li> リアルタイムでタップ数をカウント</li>
+                    <li> ベストスコアを自動保存</li>
+                    <li> 正確なタイマー</li>
+                    <li> 新記録達成時の表示</li>
                 </ul>
             </div>
         </section>
         
-        <section>
-            <h2>🎮 使い方</h2>
+        <section id="section-2">
+            <h2>使い方</h2>
             
             <h3>1. ゲームを始める</h3>
             <p>画面中央の「スタート」ボタンをタップすると、5秒間のカウントダウンが始まります。</p>
@@ -171,36 +89,28 @@
             <p>「もう一度挑戦」ボタンで何度でもチャレンジできます。</p>
         </section>
         
-        <section>
-            <h2>❓ よくある質問（FAQ）</h2>
+        <section id="section-3">
+            <h2>よくある質問（FAQ）</h2>
             
-            <h3>Q1. ベストスコアはどこに保存されますか？</h3>
-            <p>A. ベストスコアはお使いの端末内にローカル保存されます。外部サーバーには送信されません。</p>
+            <details><summary>Q1. ベストスコアはどこに保存されますか？</summary><p>A. ベストスコアはお使いの端末内にローカル保存されます。外部サーバーには送信されません。</p>
             
-            <h3>Q2. ベストスコアをリセットできますか？</h3>
-            <p>A. 現在のバージョンではリセット機能はありません。アプリを削除して再インストールするとリセットされます。</p>
+            </details><details><summary>Q2. ベストスコアをリセットできますか？</summary><p>A. 現在のバージョンではリセット機能はありません。アプリを削除して再インストールするとリセットされます。</p>
             
-            <h3>Q3. オフラインでもプレイできますか？</h3>
-            <p>A. はい、インターネット接続がなくてもゲーム自体はプレイできます。ただし、広告の表示にはインターネット接続が必要です。</p>
+            </details><details><summary>Q3. オフラインでもプレイできますか？</summary><p>A. はい、インターネット接続がなくてもゲーム自体はプレイできます。ただし、広告の表示にはインターネット接続が必要です。</p>
             
-            <h3>Q4. 広告を非表示にできますか？</h3>
-            <p>A. 現在のバージョンでは広告を非表示にする機能はありません。今後のアップデートで広告なし版の提供を検討しています。</p>
+            </details><details><summary>Q4. 広告を非表示にできますか？</summary><p>A. 現在のバージョンでは広告を非表示にする機能はありません。今後のアップデートで広告なし版の提供を検討しています。</p>
             
-            <h3>Q5. ランキング機能はありますか？</h3>
-            <p>A. 現在のバージョンにはランキング機能はありません。今後のアップデートで追加予定です。</p>
+            </details><details><summary>Q5. ランキング機能はありますか？</summary><p>A. 現在のバージョンにはランキング機能はありません。今後のアップデートで追加予定です。</p>
             
-            <h3>Q6. 何回くらいタップできるのが平均ですか？</h3>
-            <p>A. 個人差がありますが、初心者で30-40回、慣れてくると50-70回程度が目安です。100回以上タップできたら上級者です！</p>
+            </details><details><summary>Q6. 何回くらいタップできるのが平均ですか？</summary><p>A. 個人差がありますが、初心者で30-40回、慣れてくると50-70回程度が目安です。100回以上タップできたら上級者です！</p>
             
-            <h3>Q7. iPadでも使えますか？</h3>
-            <p>A. はい、iPadでもご利用いただけます。</p>
+            </details><details><summary>Q7. iPadでも使えますか？</summary><p>A. はい、iPadでもご利用いただけます。</p>
             
-            <h3>Q8. Android版はありますか？</h3>
-            <p>A. 現在はiOS版のみですが、Android版も開発を検討しています。</p>
-        </section>
+            </details><details><summary>Q8. Android版はありますか？</summary><p>A. 現在はiOS版のみですが、Android版も開発を検討しています。</p>
+        </details></section>
         
-        <section>
-            <h2>🔒 プライバシーとセキュリティ</h2>
+        <section id="section-4">
+            <h2>プライバシーとセキュリティ</h2>
             
             <h3>収集する情報</h3>
             <p>当アプリは以下の情報を取り扱います：</p>
@@ -215,8 +125,8 @@
             <p>詳細は<a href="privacy.html">プライバシーポリシー</a>をご確認ください。</p>
         </section>
         
-        <section>
-            <h2>🐛 不具合の報告</h2>
+        <section id="section-5">
+            <h2>不具合の報告</h2>
             
             <h3>以下のような問題が発生した場合</h3>
             <ul>
@@ -237,8 +147,8 @@
             </ul>
         </section>
         
-        <section>
-            <h2>💡 機能リクエスト</h2>
+        <section id="section-6">
+            <h2>機能リクエスト</h2>
             
             <p>以下のような機能追加を検討しています：</p>
             <ul>
@@ -253,8 +163,8 @@
             <p>その他、ご要望がありましたらお気軽にお知らせください！</p>
         </section>
         
-        <section>
-            <h2>📊 システム要件</h2>
+        <section id="section-7">
+            <h2>システム要件</h2>
             <ul>
                 <li><strong>対応OS</strong>: iOS 13.0以降</li>
                 <li><strong>対応デバイス</strong>: iPhone、iPad、iPod touch</li>
@@ -264,8 +174,8 @@
             </ul>
         </section>
         
-        <section>
-            <h2>🔄 アップデート情報</h2>
+        <section id="section-8">
+            <h2>アップデート情報</h2>
             
             <h3>バージョン 1.0.0（2026年2月）</h3>
             <ul>
@@ -276,17 +186,24 @@
             </ul>
         </section>
         
-        <div class="contact-box">
-            <h2>📧 お問い合わせ</h2>
+        <section class="reach" id="contact">
+            <h2>お問い合わせ</h2>
             <p>ご質問、不具合の報告、機能リクエストなどございましたら、お気軽にお問い合わせください。</p>
-            <p><strong>メール:</strong> <a href="mailto:natto.appstudio@gmail.com">natto.appstudio@gmail.com</a></p>
-            <p style="margin-top: 20px; font-size: 14px;">通常、24-48時間以内に返信いたします。</p>
-        </div>
+            <p><strong>メール:</strong> <a href="mailto:natto.appstudio@gmail.com" class="mail-link">natto.appstudio@gmail.com</a></p>
+            <p>通常、24-48時間以内に返信いたします。</p>
+        </section>
         
-        <footer style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 14px;">
-            <p>&copy; 2026 5秒タップチャレンジ. All rights reserved.</p>
-            <p><a href="privacy.html" style="color: #667eea; text-decoration: none;">プライバシーポリシー</a></p>
-        </footer>
+        
+    </article>
     </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="privacy.html">プライバシーポリシー</a>
+        <a class="up" href="#top">ページ上部へ <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  </main>
 </body>
 </html>
